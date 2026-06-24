@@ -1,12 +1,14 @@
 # Prototypical Networks for Few-shot Learning
 
+[![CI](https://github.com/ulises-jeremias/prototypical-networks-tf/actions/workflows/ci.yml/badge.svg)](https://github.com/ulises-jeremias/prototypical-networks-tf/actions/workflows/ci.yml)
+
 <img width="896" alt="Screenshot 2019-04-02 at 9 53 06 AM" src="https://user-images.githubusercontent.com/23639048/55438102-5d9e4c00-55a9-11e9-86e2-b4f79f880b83.png">
 
 Implementation of Prototypical Networks for Few-shot Learning paper (https://arxiv.org/abs/1703.05175) in TensorFlow 2.0. Model has been tested on Omniglot and MiniImagenet datasets with the same splitting as in the paper.
 
 <details><summary>Dependencies and Installation</summary>
 
-* The code has been tested on Ubuntu 18.04 with Python 3.6.8 and TensorFflow 2.0.0-alpha0
+* The code has been tested on Ubuntu 22.04 with Python 3.10 and TensorFlow 2.16+
 * The two main dependencies are TensorFlow and Pillow package (Pillow is included in dependencies)
 * To install `protonet` lib run `python setup.py install`
 * Run `./bin/download_omniglot.sh` from repo's root directory to download Omniglot dataset
